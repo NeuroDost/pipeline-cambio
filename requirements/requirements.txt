@@ -1,0 +1,5 @@
+requests==2.32.3 #API´s que vai trabalhar
+pandas==2.2.3 #transformações dos dados
+SQLAlchemy==2.0.36 #integração com postgre
+psycopg2-binary==2.9.10
+pymongo==4.10.1 #para o mongo
